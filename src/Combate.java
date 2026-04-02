@@ -12,8 +12,10 @@ public class Combate {
 
             if (escolha == 1) {
                 jogador.atacar(inimigo);
-            } else {
-                System.out.println("Você se defendeu!");
+            } else if (escolha == 2) {
+                jogador.defender();
+            }else{
+                System.out.println("Escolha invalida. Nenhuma ação realizada no turno!!");
             }
 
             if (inimigo.estaVivo()) {
