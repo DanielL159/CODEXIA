@@ -62,7 +62,7 @@ public abstract class Personagem {
         }
 
         System.out.println(nome + " recebeu " + danoFinal + " de dano!");
-        System.out.println("Vida restante: " + vida);
+        System.out.println("Vida restante de " + nome +": "+ vida);
 
         defendendo = false; // defesa dura só 1 turno
     }

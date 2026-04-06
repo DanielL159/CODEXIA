@@ -15,7 +15,11 @@ public class Jogador extends Personagem{
     }
 
     public void guardarItem(String item){
+
         bolsa.add(item);
+    }
+    public boolean temItem(String item){
+        return bolsa.contains(item);
     }
 
     public void ganharExperiencia(int experiencia){

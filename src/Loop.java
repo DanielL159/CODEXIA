@@ -3,20 +3,19 @@ import java.util.Scanner;
 public class Loop {
     private static int repeticoes = 0;
     public static void iniciar(Jogador jogador, Scanner sc) {
-        repeticoes++;
-
-        System.out.println("\nVocê entra em um corredor escuro...");
-        System.out.println("Você anda... anda...");
-        System.out.println("E percebe algo estranho...");
-        System.out.println("Você já esteve aqui antes.\n");
-        if (repeticoes > 1) {
-            System.out.println("\nVocê tem a sensação de já ter feito isso antes...");
-        }
-
 
         boolean saiu = false;
 
         while (!saiu && jogador.estaVivo()) {
+            repeticoes++;
+            System.out.println("\nVocê entra em um corredor escuro");
+            System.out.println("Você anda... anda...");
+            System.out.println("E percebe algo estranho");
+            System.out.println("Você já esteve aqui antes.\n");
+
+            if (repeticoes > 1) {
+                System.out.println("\nVocê tem a sensação de já ter feito isso antes...");
+            }
 
             System.out.println("O que você faz?");
             System.out.println("1 - Continuar andando");
@@ -30,13 +29,13 @@ public class Loop {
                 case 1:
                     System.out.println("\nVocê continua andando...");
                     System.out.println("Mas tudo parece igual.");
-                    jogador.receberDano(5);
+                    jogador.receberDano(10);
                     break;
 
                 case 2:
                     System.out.println("\nVocê tenta voltar...");
                     System.out.println("Mas acaba no mesmo lugar.");
-                    jogador.receberDano(5);
+                    jogador.receberDano(10);
                     break;
 
                 case 3:
@@ -66,10 +65,10 @@ public class Loop {
 
                         if (r1 == 2) {
                             System.out.println("\nVocê finalmente entendeu o padrão" + "\nO ambiente ao seu redor começa a se desfazer");
-                            System.out.println("\nVocê finalmente entendeu o padrão");
                             System.out.println("Não era sobre andar ou voltar" + "\nEra sobre encontrar a condição de saída.");
                             System.out.println("Era sobre encontrar a condição de saída.");
                             System.out.println("\nO LOOP FOI QUEBRADO!");
+                            jogador.ganharExperiencia(50);
                             saiu = true;
                         } else {
                             System.out.println("\nA interpretação falhou...");
@@ -86,7 +85,7 @@ public class Loop {
                 default:
                     System.out.println("\nVocê hesita.");
                     System.out.println("E o tempo passa.");
-                    jogador.receberDano(5);
+                    jogador.receberDano(10);
             }
         }
 

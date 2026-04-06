@@ -58,17 +58,62 @@ public class Main {
             System.out.println("\nVocê foi derrotado logo no início da jornada.");
             return;
         }
+        System.out.println("Meus parabens pela sua primeira vitoria.\n" +"Como recompensa o inimigo dropa um item que parece um ponto final.");
+        System.out.println("Guarde muito bem esse item ele sera importaente mais a frente");
+        principal.guardarItem("Ponto (.)");
 
         Loop.iniciar(principal,sc);
 
+        System.out.println("Voce continua sua jornada e derrepente um bug gigante aparece");
+        System.out.println("O que você fará?");
+        System.out.println("1 - Lutar\n2 - Fugir");
 
-            // SEGUNDO INIMGIO (LOOP INFINITO)
-            // TERCEIRO INIMIGO (BUG)
-            // CHEFÃO (PONTO E VIRGULA)
+        escolha = sc.nextInt();
 
-        System.out.println("Ate a proxima " + principal.getNome() +"\nO grade "+ principal.getCategoria());
+        if (escolha == 2) {
+            System.out.println("\nVocê tenta fugir...");
+            System.out.println("Mas ninguem consegue fugir de um bug pequeno quem dira de um grande.");
+        } else if (escolha != 1) {
+            System.out.println("\nVocê hesitou...");
+            System.out.println("Agora não há escolha além de lutar!");
+        }
+
+        Inimigo oGrande_Bug = new Inimigo("Bug",140, 18,8);
+        Combate.iniciar(principal,bug);
+        if (!principal.estaVivo()) {
+            System.out.println("\nVocê foi derrotado logo no início da jornada.");
+            return;
+        }
+        System.out.println("Meus parabens pela sua primeira vitoria.\n" +"Como recompensa o inimigo dropa um item que parece um ponto final.");
+        System.out.println("Guarde muito bem esse item ele sera importaente mais a frente");
+        principal.guardarItem("Virgula (,)");
+
+        Boss.iniciar(principal,sc);
+
+        System.out.println("\nO silêncio toma conta da caverna" +"\nO código ao seu redor finalmente se organiza.\n");
+
+        System.out.println("\nO caminho se abre"+"\nMas antes de sair, algo fica em sua mente.\n");
+
+        System.out.println("Nem todo erro é o fim.");
+        System.out.println("Nem todo loop é prisão.");
+        System.out.println("E nem toda repetição é em vão.\n");
+
+        System.out.println("Na jornada...");
+        System.out.println("Nem toda vírgula é pausa.");
+        System.out.println("E nem todo ponto é final.\n");
+
+        System.out.println("Às vezes, é preciso continuar em meio aos desafios e bugs da jornada ate quando tudo para ser repetitivo e não parece ter final.");
+        System.out.println("Até encontrar o momento certo de encerrar.\n");
+
+        System.out.println("E quando você entende isso.");
+        System.out.println("Você não apenas escreve código.");
+        System.out.println("Você evolui.\n");
 
 
+        System.out.println("Parabéns, " + principal.getNome() + ".");
+        System.out.println("Agora você é um " + principal.getCategoria() + ".\n");
+
+        System.out.println("\n> SYSTEM.OUT.PRINTLN(\"READY FOR NEXT CHALLENGE...\");");
 
     }
 }

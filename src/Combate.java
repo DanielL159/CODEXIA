@@ -5,6 +5,7 @@ public class Combate {
         Scanner sc = new Scanner(System.in);
 
         while (jogador.estaVivo() && inimigo.estaVivo()) {
+            System.out.println("A luta inicia o que vc fara ?");
             System.out.println("\n1 - Atacar");
             System.out.println("2 - Defender");
 
@@ -25,7 +26,7 @@ public class Combate {
 
         if (jogador.estaVivo()) {
             System.out.println("✅ Você venceu!");
-            jogador.ganharExp(50);
+            jogador.ganharExperiencia(50);
         } else {
             System.out.println("💀 Você perdeu...");
         }
